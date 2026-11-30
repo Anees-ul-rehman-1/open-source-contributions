@@ -2,6 +2,7 @@
 
 A centralized record of my open-source pull requests, bug fixes, documentation improvements, and community involvement across various projects. 
 
+*Note: Practice repositories used strictly for learning Git workflows are excluded to keep this log focused on real-world projects.* 
 
 #### Contribution Summary
 
